@@ -4,10 +4,14 @@
 
 <img src="assets/icon.svg" width="96" height="96" alt="Symbol: ein Chip mit grünem Kameraweg und drei gelben Punkten">
 
-Dieses Paket lässt das **Basismodell von LingBot-Map 2.0** des Robbyant-Teams auf dem Grafikchip von Macs mit Apple-Chip
+Dieses Paket lässt das Basismodell von
+**[LingBot-Map 2.0 (lingbot-map-v2)](https://github.com/Robbyant/lingbot-map-v2)** des Robbyant-Teams auf dem Grafikchip von Macs mit Apple-Chip
 laufen (PyTorch MPS). Das Original braucht eine Nvidia-Karte mit CUDA und FlashInfer. Hinein kommt ein Ordner mit
 Videobildern, heraus kommen je Bild eine Kameraposition, ein Satz Linsendaten und eine Tiefenkarte.
 
+> **Originalprojekt:** [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2) ·
+> [Arbeit](https://arxiv.org/abs/2611.36099) · [Gewichte](https://huggingface.co/robbyant/lingbot-map-v2-base-streaming)
+>
 > **Inoffiziell.** Nicht von den Autoren von LingBot-Map 2.0, von Robbyant oder Meta erstellt, unterstützt oder empfohlen.
 > **Nur für nichtkommerzielle Zwecke.** Siehe [Lizenz](#lizenz).
 

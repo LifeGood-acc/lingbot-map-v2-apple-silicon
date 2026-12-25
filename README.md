@@ -4,10 +4,14 @@ English · [Deutsch](README.de.md)
 
 <img src="assets/icon.svg" width="96" height="96" alt="Icon: a chip with a green camera path and three yellow points">
 
-This package runs the **LingBot-Map 2.0 base streaming model** by the Robbyant team on the GPU of Apple Silicon Macs
+This package runs the base streaming model of
+**[LingBot-Map 2.0 (lingbot-map-v2)](https://github.com/Robbyant/lingbot-map-v2)** by the Robbyant team on the GPU of Apple Silicon Macs
 (PyTorch MPS). The original needs an NVIDIA GPU with CUDA and FlashInfer. Input is a folder of video frames, output is
 one camera pose, one set of intrinsics and one depth map per frame.
 
+> **Original project:** [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2) ·
+> [paper](https://arxiv.org/abs/2611.36099) · [weights](https://huggingface.co/robbyant/lingbot-map-v2-base-streaming)
+>
 > **Unofficial.** Not made, supported or endorsed by the authors of LingBot-Map 2.0, Robbyant or Meta.
 > **Non-commercial use only.** See [License](#license).
 

@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "LingBotMapV2-Apple-Silicon"
+name = "lingbot-map-v2-apple-silicon"
 version = "0.1.0"
 description = "Unofficial Apple Silicon (MPS) port of the LingBot-Map V2 base streaming model, non-commercial use only"
 readme = "README.md"
@@ -14,6 +14,9 @@ authors = [{ name = "LifeGood" }]
 # The original package is installed separately with --no-deps (see README): it
 # requires FlashInfer, which this port replaces.
 dependencies = ["torch>=2.8", "numpy", "Pillow", "opencv-python", "huggingface_hub>=0.25", "safetensors>=0.4.3"]
+
+[project.urls]
+"Original project" = "https://github.com/Robbyant/lingbot-map-v2"
 
 [project.scripts]
 lingbot-map2-mps = "lingbot_map2_mps.__main__:main"

@@ -2,8 +2,6 @@
 
 [English](README.md) · Deutsch
 
-<img src="assets/icon.svg" width="96" height="96" alt="Symbol: ein Chip mit grünem Kameraweg und drei gelben Punkten">
-
 Dieses Paket lässt das Basismodell von
 **[LingBot-Map 2.0 (lingbot-map-v2)](https://github.com/Robbyant/lingbot-map-v2)** des Robbyant-Teams auf dem Grafikchip von Macs mit Apple-Chip
 laufen (PyTorch MPS). Das Original braucht eine Nvidia-Karte mit CUDA und FlashInfer. Hinein kommt ein Ordner mit

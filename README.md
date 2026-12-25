@@ -2,8 +2,6 @@
 
 English · [Deutsch](README.de.md)
 
-<img src="assets/icon.svg" width="96" height="96" alt="Icon: a chip with a green camera path and three yellow points">
-
 This package runs the base streaming model of
 **[LingBot-Map 2.0 (lingbot-map-v2)](https://github.com/Robbyant/lingbot-map-v2)** by the Robbyant team on the GPU of Apple Silicon Macs
 (PyTorch MPS). The original needs an NVIDIA GPU with CUDA and FlashInfer. Input is a folder of video frames, output is
